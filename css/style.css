@@ -1,0 +1,853 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    color: #0f1111;
+
+}
+
+
+.main-block {
+    min-width: 1000px;
+}
+
+
+.nav-header {
+    height: 100%;
+}
+
+.header-change {
+    background-color: #131921;
+    height: 100%;
+    min-width: 1000px;
+}
+
+.first-part {
+    position: relative;
+    height: 60px;
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+
+}
+
+.logoblock {
+    display: flex;
+    width: auto;
+    height: 60px;
+    flex: 0 0 auto;
+
+}
+
+.amalogo {
+    /*width:0 0 100%; width:10%;*/
+    width: auto;
+    margin-left: 15px;
+}
+
+.amalogo a {
+    width: auto;
+    height: 50px;
+    margin: 1px;
+    padding: 1px 5px 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+
+}
+
+.amalogo a span {
+    color: white;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+
+
+
+}
+
+.amalogo a .in {
+    margin-top: 9px;
+    font-size: 16px;
+}
+
+.textside {
+    width: auto;
+    height: 60px;
+    margin-right: 20px;
+    margin-left: 15px;
+}
+
+.textside a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 50px;
+    width: auto;
+    flex: 1 1 auto;
+    text-decoration: none;
+    color: white;
+    padding-right: 10px;
+
+}
+
+/* ICON */
+.img-flex {
+    height: 60px;
+    order: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+
+}
+
+.img-flex img {
+    position: relative;
+    width: 18px;
+    height: 50px;
+    max-width: 100%;
+
+    top: 10px;
+    object-fit: contain;
+}
+
+/* TEXT */
+.middle-text {
+    order: 2;
+    min-width: 0;
+    padding: 10px 0px 5px 0px;
+    flex: 0 0 auto;
+}
+
+#smalltext,
+#unique {
+    padding: 1px;
+}
+
+#smalltext {
+    margin: 0;
+    font-size: 12px;
+    line-height: 14px;
+
+    color: white;
+}
+
+#unique {
+    margin: 0;
+    font-size: 15px;
+    line-height: 16px;
+    color: white;
+
+}
+
+/* Search section */
+.nav-second-part {
+    display: flex;
+    height: 60px;
+    flex: 1 1 auto;
+    width: auto;
+    align-items: center;
+
+
+}
+
+
+.nav-child-part {
+    flex: 1 1 auto;
+    display: flex;
+    height: 40px;
+    align-items: center;
+    margin: 0 18px 0 18px;
+    border: 3px solid orange;
+
+
+    border: none;
+
+
+}
+
+
+.child-part {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+
+    min-width: 0;
+    height: 40px;
+
+
+
+}
+
+.all {
+
+    flex: 0 0 auto;
+    align-items: center;
+    background-color: none;
+}
+
+.all button {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 2px 0px 0px 2px;
+    width: 100%;
+    height: 100%;
+
+
+}
+
+.main-tag {
+    font-size: 12px;
+    background-color: none;
+    background-color: rgb(238, 226, 226);
+    color: black;
+
+}
+
+.drop-down-head {
+    display: none;
+}
+
+/* Search input container*/
+.input {
+    flex: 1 1 auto;
+    width: auto;
+    height: auto;
+}
+
+
+.input-text {
+    width: 100%;
+
+}
+
+/* Search input */
+.input input {
+    padding: 6px 10px 6px 5px;
+    width: 100%;
+    max-width: 2000px;
+    height: 36px;
+    border: none;
+    outline: none;
+}
+
+input {
+    border: none;
+}
+
+.search-tag {
+    position: relative;
+    flex: 0 0 auto;
+    align-items: center;
+    border-radius: 10px;
+
+    height: 90%;
+}
+
+.search-button {
+    padding: 1px 15px 1px 15px;
+    background-color: orange;
+    border: none;
+    height: 100%;
+
+
+}
+
+.bi-search {
+
+    font-size: 18px;
+    color: black;
+}
+
+/* Container for language selector */
+.third-layer-part {
+    position: relative;
+    display: flex;
+    width: auto;
+    align-items: center;
+    height: 60px;
+    /* Matched header height (was 600px) */
+    padding-left: 12px;
+    padding-right: 5px;
+}
+
+/* Hover trigger container */
+.Default-lang-section {
+    position: relative;
+    display: flex;
+    gap: 4px;
+    padding: 0 5px;
+    width: auto;
+    height: 100%;
+    align-items: center;
+    cursor: pointer;
+}
+
+.arrow-check {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-top: 3px;
+
+}
+
+.bi-caret-down-fill {
+    font-size: 10px;
+    color: grey;
+    width: auto;
+    height: 5px;
+
+}
+
+.Hello-sign-arrow {
+    display: flex;
+    align-items: center;
+    font-size: 10px;
+    color: grey;
+    width: auto;
+    height: 60px;
+
+}
+
+/* HIDE DROPDOWN BY DEFAULT */
+.section-lang {
+    display: none;
+    /* Hidden by default */
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 260px;
+    background-color: white;
+    padding: 18px 16px 15px 16px;
+    border: 1px solid #d5d9d9;
+    border-radius: 3px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    z-index: 1000;
+}
+
+/* SHOW DROPDOWN ON HOVER OVER PARENT LAYER */
+.third-layer-part:hover .section-lang {
+    display: block;
+}
+
+/* Top Arrow Triangle */
+.section-lang::before {
+    content: "";
+    position: absolute;
+    top: -9px;
+    left: 20px;
+    width: 14px;
+    height: 14px;
+    background-color: white;
+    border-left: 1px solid #d5d9d9;
+    border-top: 1px solid #d5d9d9;
+    transform: rotate(45deg);
+}
+
+
+.Hello-block {
+    width: auto;
+    height: 60px;
+    display: flex;
+    vertical-align: center;
+    gap: 5px;
+}
+
+
+.hello-next {
+    height: 100%;
+    margin: 0 10px 0 5px;
+    padding: 10px 0 0 5px;
+    align-items: center;
+    white-space: nowrap;
+
+}
+
+#sign-in {
+    font-size: 12px;
+    color: white;
+    text-align: left;
+    flex-shrink: 0;
+
+}
+
+
+
+#Account-Lists {
+    flex-shrink: 0;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+
+}
+
+
+.language-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    cursor: pointer;
+    padding: 4px 2px;
+    font-size: 13px;
+    color: #333;
+    user-select: none;
+}
+
+/* Hide standard HTML radio input */
+.language-option input[type="radio"] {
+    display: none;
+}
+
+/* Custom Radio Circle Container */
+.custom-radio {
+    position: relative;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #888;
+    border-radius: 50%;
+    background-color: #fff;
+    flex-shrink: 0;
+}
+
+/* The Orange Dot Inside (Hidden initially) */
+.custom-radio::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #e77600;
+    display: none;
+    /* Default Hidden */
+}
+
+
+
+
+
+/* RULE 1: Show orange dot when radio input is CHECKED */
+.language-option input[type="radio"]:checked+.custom-radio::after {
+    display: block;
+}
+
+/* RULE 2: Show orange dot when HOVERING over the option */
+.language-option:hover .custom-radio::after {
+    display: block !important;
+}
+
+/* Highlight option text on hover */
+.language-option:hover .language-name {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+
+.language-divider {
+    height: 1px;
+
+    background-color: #e7e7e7;
+
+    margin: 8px 0;
+}
+
+/* ==============================
+           COUNTRY SECTION
+        ============================== */
+
+.country-section {
+    padding-top: 5px;
+}
+
+
+.country-info {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 13px;
+
+    color: #333;
+
+    margin-bottom: 12px;
+}
+
+
+.india-flag {
+    width: 18px;
+    height: 12px;
+
+    object-fit: cover;
+}
+
+
+.country-link {
+    display: block;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #007185;
+
+    text-decoration: none;
+}
+
+
+.country-link:hover {
+    color: #c45500;
+
+    text-decoration: underline;
+}
+
+.return-part {
+    display: flex;
+    height: 60px;
+    width: auto;
+
+}
+
+.return-next {
+    display: flex;
+    flex-direction: column;
+    gap: -2px;
+
+    padding: 0 0 0 10px;
+    height: 100%;
+    white-space: nowrap;
+}
+
+.return {
+    color: white;
+    font-size: 11px;
+    padding: 10px 0 0 0;
+
+
+}
+
+.orders {
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding-bottom: 10px;
+    flex-shrink: 0;
+}
+
+.cart-option {
+    width: auto;
+    height: 60px;
+    display: flex;
+    flex-shrink: 0;
+
+}
+
+.option-child {
+
+    margin: 0 10px 0 10px;
+    height: 100%;
+    padding: 2px 5px 0 0;
+
+}
+
+.cart-mid-section {
+    position: relative;
+    color: white;
+    top: 12px;
+    font-size: 13px;
+}
+
+.nav-second-part-menu {
+
+    height: 40px;
+    background-color: #232f3e;
+    ;
+    min-width: 1000px;
+}
+
+.nav-second-child {
+
+    height: 100%;
+
+}
+
+.nav-li-block {
+    display: flex;
+    flex-direction: row;
+
+
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 40px;
+}
+
+.sidemenu-line {
+    position: relative;
+    width: auto;
+    color: white;
+    height: 22px;
+    /* margin-left:5px;*/
+
+}
+
+.sidebar-span {
+    width: auto;
+    height: 100%;
+    margin-left: 4px;
+    padding: 3px;
+
+}
+
+.All-text {
+    margin-right: 10px;
+}
+
+.sidebar-span img {
+    width: 20px;
+    height: 20px;
+
+
+}
+
+/*
+.product-list{
+    display:flex;
+    gap:15px;
+
+    height:22px;
+    margin:0 8px 0 8px;
+}
+.nav-li-block li {
+    list-style:none;
+    width:auto;
+    color:white;
+    font-size:14px;
+   padding:0 2px 0 2px;
+
+}*/
+
+.product-list-container {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    flex: 1;
+    /* Takes available space */
+}
+
+.product-list {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    /* Prevents text breaking */
+}
+
+.product-list li {
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+    /* Prevents items from shrinking */
+}
+
+/* Overflow Menu Styles */
+.overflow-dropdown {
+    position: relative;
+    display: none;
+    /* Hidden by default */
+}
+
+.more-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0 10px;
+}
+
+.overflow-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #232f3e;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    border: 1px solid #3a4553;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+.overflow-dropdown:hover .overflow-list {
+    display: block;
+}
+
+.overflow-list li {
+    padding: 8px 16px;
+    white-space: nowrap;
+}
+
+.overflow-list li:hover {
+    background-color: #37475a;
+}
+
+.great-indian-festival {
+    position: relative;
+
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    height: 22px;
+}
+
+.Heading {
+    color: white;
+    margin-top: 5px;
+    margin-left: 70px;
+
+}
+
+.heading-arrow {
+    color: white;
+
+
+}
+
+
+.product-class{
+    background-color: red;
+    height:auto;
+    width:100%;
+}
+.product-section {
+     height:100%;
+    width:100%;
+   /* width: 1500px;
+    background-color: white;
+    height: auto;*/
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.product-section-sec {
+    
+    background-color: white;
+    width:1650px;
+    height:auto;
+    
+}
+
+.first-product-line {
+    display: flex;
+    width: 100%;
+    height:100%;
+   /* margin:10px 0px 0 15px;*/
+ /*  padding:10px 20px 0 0px;*/
+ justify-content: left;
+ padding-top:10px;
+ gap:8px;
+  overflow: auto;
+   text-overflow:auto;
+
+
+
+}
+
+.radius h2{
+  /*  position:absolute;
+    top:120px;
+    color:white;
+    font-weight:600;
+    font-size:35px;
+    width:300px;
+    height:40px;
+    margin-left:10px;*/
+}
+
+/*.child-part*/
+.product-list {
+    border-radius: 15px;
+    width: 307px;
+}
+   
+.four-image{
+    width:140px;
+    height: 150px;
+    padding:4px;
+    border-radius:12px;
+}
+
+.radius{
+  border-radius:15px;
+ 
+
+
+}
+
+.box-color{
+    background-color: #063ea5;
+    padding:15px 12px;
+    width:307px;
+   
+}
+
+.box-color h2{
+    color:white;
+    font-weight: bold;
+    font-size:30px;
+}
+.box-inside
+{
+    position:relative;
+    top:100px;
+    width:290px;
+   
+    display:grid;
+   grid-template-columns: repeat(2,1fr);
+}
+
+.heading-text{
+    position: absolute;
+    margin:10px;
+    text-overflow: ellipsis;
+   
+}
+
+.heading-text h2{
+    font-size:25px;
+      
+     
+ 
+}
+
+
+/*
+.img-span{
+    width:100%;
+    height:0%;
+}*/
