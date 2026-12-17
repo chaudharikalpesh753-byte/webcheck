@@ -1,0 +1,142 @@
+/* Tablet */
+@media (max-width: 992px) and (min-width:768px) {
+    .product-flex {
+        max-width: 950px;
+    }
+
+    .product-section {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-card {
+        max-width: 500px;
+        
+    }
+    .main-section{
+     
+        margin:15px;
+        padding:10px;
+    
+}
+
+    .bg-container{
+        width:950px;
+         margin:15px;
+        padding:10px;
+    }
+/*
+    .Advertise{
+       
+        min-width:950px;
+        margin:15px;
+        padding:10px;
+        background-color: blue;
+    }*/
+}
+
+ @media (max-width:425px){
+.nav-navigation{
+    width:100%;
+        min-width:800px;
+    }
+    #navbar{
+        min-width:600px;
+    }
+    .shop-section{
+        grid-template-columns:repeat(2,1fr);
+       min-width:10vw;
+        margin:auto;
+    }
+   .box{
+        width:100%;
+        margin:0px;
+    }
+    .box-img{
+  width:100%;
+
+        align-items:center;
+        justify-content: center;
+    }
+    .img-wrapper{
+        max-width:150px;
+        gap:10px;
+       margin:10px;
+    }
+    .img-wrapper img{
+        width:150px;
+    }
+    .a-page{
+        max-width:800px;
+        min-width:800px;
+    }
+    
+    .empty-first{
+        min-width:600px;
+        max-width:800px;
+    }
+
+      .product-flex {
+        min-width: 780px;
+    }
+
+    .product-section {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-card {
+        max-width: 400px;
+
+    }
+
+    .gw-content-grid{
+        min-width:780px;
+        margin-top:20px;
+    }
+    .unordered-list-content{
+        min-width:800px;
+    }
+    .feed-carousel-card img{
+        width:auto;
+    }
+
+    .Advertise{
+        min-width:780px;
+    }
+    .footer-main{
+        min-width:780px;
+    }
+    
+#navFooter.navLeftFooter
+{
+    min-width:780px;
+}
+.NavFooterverticalcolumn{
+    min-width:780px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    text-align:center;
+    
+}
+
+.footer-col3,
+.footer-col4{
+    display:none;
+}
+/*
+.NavInnerFooterGap{
+    display:none;
+}
+*/
+.lastBox{
+    min-width:780px;
+}
+
+.insideboxFirst{
+    min-width:780px;
+}
+
+}
+//mobile.css
